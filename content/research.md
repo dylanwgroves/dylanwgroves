@@ -263,6 +263,12 @@ title: "Research"
 ## Policy Papers
 
 <div class="paper">
+<div class="title"><a href="/reports/twubakane_evaluation_report_2026.pdf" target="_blank">Twubakane radio drama reduces physical violence against women in rural Rwanda</a></div>
+<div class="authors">Horace Gninafon, Donald P. Green, Dylan W. Groves, Aline Umubyeyi</div>
+<div class="venue">Evaluation report with NOVAH, RWAMREC and IPA (2026)</div>
+</div>
+
+<div class="paper">
 <div class="title"><a href="https://unesdoc.unesco.org/ark:/48223/pf0000389301" target="_blank">Journalism for development: the role of journalism promoting democracy and political accountability and sustainable development</a></div>
 <div class="authors">Joseph E. Stiglitz, Anya Schiffrin, Dylan W. Groves</div>
 </div>
