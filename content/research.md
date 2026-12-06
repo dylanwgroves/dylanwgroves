@@ -264,7 +264,6 @@ title: "Research"
 
 <div class="paper">
 <div class="title"><a href="/reports/twubakane_evaluation_report_2026.pdf" target="_blank">Twubakane radio drama reduces physical violence against women in rural Rwanda</a></div>
-<div class="authors">Horace Gninafon, Donald P. Green, Dylan W. Groves, Aline Umubyeyi</div>
 <div class="venue">Evaluation report with NOVAH, RWAMREC and IPA (2026)</div>
 </div>
 
