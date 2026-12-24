@@ -16,7 +16,7 @@
 <link rel="apple-touch-icon" href="icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<link rel="preload" href="site.bin?v=fff4eedd5c" as="fetch" crossorigin>
+<link rel="preload" href="site.bin?v=327c50a341" as="fetch" crossorigin>
 <style id="wait">
 body { margin: 0; min-height: 100vh; display: grid; place-content: center; justify-items: center; gap: 18px; padding: 24px; box-sizing: border-box; background: #1f4a30; color: #fcfaf0; font: 500 19px/1.5 Figtree, system-ui, sans-serif; text-align: center; }
 #wait-form { display: grid; gap: 12px; width: min(340px, 86vw); }
@@ -51,7 +51,7 @@ async function unlock(key, raw) {
 async function go(key) {
   let raw, site;
   try {
-    const r = await fetch('site.bin?v=fff4eedd5c');
+    const r = await fetch('site.bin?v=327c50a341');
     if (!r.ok) throw new Error(r.status);
     raw = await r.arrayBuffer();
   } catch { $('wait-text').textContent = 'This needs the internet. Check your connection, then open the link again.'; return; }

@@ -5,3 +5,4 @@ desktop.ini
 
 # Local state for the WhatsApp blog queue (see .claude/skills/blogpost/SKILL.md)
 .claude/blog-queue.json
+node_modules/

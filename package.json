@@ -1,0 +1,9 @@
+{
+  "name": "dylanwgroves-site",
+  "private": true,
+  "type": "module",
+  "description": "Only for the function in netlify/functions. The site itself is built by Hugo.",
+  "dependencies": {
+    "@netlify/blobs": "11.1.15"
+  }
+}

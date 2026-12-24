@@ -4,6 +4,7 @@
 
 [build.environment]
   HUGO_VERSION = "0.161.1"
+  NODE_VERSION = "22"
 
 # Ozongombe Zetu, the cattle records site, runs on PythonAnywhere. 302 so the address can change later.
 [[redirects]]
