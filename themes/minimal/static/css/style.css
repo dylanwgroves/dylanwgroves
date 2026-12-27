@@ -286,6 +286,31 @@ footer .sep { margin: 0 6px; color: var(--border); }
 
 .post-back a:hover { color: var(--text); }
 
+/* Longer posts in writing/ */
+.writing-body { font-size: 16px; }
+
+.writing-body p,
+.writing-body ul,
+.writing-body ol,
+.writing-body table { margin-bottom: 16px; }
+
+.writing-body ul,
+.writing-body ol { padding-left: 24px; }
+
+.writing-body h2,
+.writing-body h2:first-of-type { margin-top: 32px; margin-bottom: 12px; }
+
+.writing-body h3 { font-size: 16px; margin-top: 24px; margin-bottom: 8px; }
+
+.writing-body table { border-collapse: collapse; font-size: 15px; }
+
+.writing-body th,
+.writing-body td { padding: 4px 16px 4px 0; border-bottom: 1px solid var(--border); text-align: left; }
+
+.writing-body .footnotes { font-size: 14px; color: var(--muted); }
+
+.writing-body .footnotes hr { border: 0; border-top: 1px solid var(--border); margin: 32px 0 16px; }
+
 /* Teaching */
 .course { margin-bottom: 20px; }
 

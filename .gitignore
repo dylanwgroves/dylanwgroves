@@ -6,3 +6,6 @@ desktop.ini
 # Local state for the WhatsApp blog queue (see .claude/skills/blogpost/SKILL.md)
 .claude/blog-queue.json
 node_modules/
+
+# Unpublished posts (the GitHub repo is public)
+content/writing/drafts/
